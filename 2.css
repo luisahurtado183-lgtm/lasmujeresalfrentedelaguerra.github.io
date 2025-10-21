@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: url('https://tse2.mm.bing.net/th/id/OIP.4OA2cLVElx5-oBrblW_84wHaEK?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3') center/cover no-repeat;
+  background-attachment: fixed;
+  color: #fff;
+}
+
+.hero {
+  text-align: center;
+  padding: 4rem 1rem;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #f5d88b;
+  text-transform: uppercase;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #eaeaea;
+}
+
+.book {
+  width: 90%;
+  max-width: 800px;
+  margin: 3rem auto;
+  background: #fdf8f1;
+  color: #222;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.3);
+  position: relative;
+}
+
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+  animation: fade 0.7s ease;
+}
+
+.page h2 {
+  color: #7a5a27;
+}
+
+.page img {
+  width: 100%;
+  border-radius: 15px;
+  margin-top: 1rem;
+}
+
+.controls {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+button {
+  background: #7a5a27;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.5rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  margin: 0 0.5rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #b88645;
+}
+
+.gallery {
+  background: rgba(0,0,0,0.7);
+  padding: 2rem;
+  text-align: center;
+}
+
+.gallery h2 {
+  color: #f5d88b;
+  margin-bottom: 1.5rem;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 0.4s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
+
+footer {
+  background: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+@keyframes fade {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
